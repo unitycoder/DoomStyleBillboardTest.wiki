@@ -7,4 +7,5 @@
 - Billboard tutorial (spherical) http://www.geeks3d.com/20140807/billboarding-vertex-shader-glsl/
 - Geometry shader billboard http://www.geeks3d.com/20140815/particle-billboarding-with-the-geometry-shader-glsl/
 - https://www.reddit.com/r/Unity3D/comments/8aiok6/saw_all_of_those_octahedral_impostors_so_i_gave/
+- daggerfall https://www.dfworkshop.net/category/daggerfall-tools/daggerfall-tools-for-unity/
 - octahedral impostors https://shaderbits.com/blog/octahedral-impostors/
