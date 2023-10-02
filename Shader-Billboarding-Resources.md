@@ -9,6 +9,7 @@
 - https://www.reddit.com/r/Unity3D/comments/8aiok6/saw_all_of_those_octahedral_impostors_so_i_gave/
 - daggerfall https://www.dfworkshop.net/category/daggerfall-tools/daggerfall-tools-for-unity/
 - octahedral impostors https://shaderbits.com/blog/octahedral-impostors/
+- shadergraph https://forum.unity.com/threads/doomsprite-like-effect-for-3d-models.1499240/
 
 ## Paid assets
 - https://assetstore.unity.com/packages/templates/systems/eight-directional-sprite-system-134177?aid=1101lGti
