@@ -10,6 +10,8 @@
 - daggerfall https://www.dfworkshop.net/category/daggerfall-tools/daggerfall-tools-for-unity/
 - octahedral impostors https://shaderbits.com/blog/octahedral-impostors/
 - shadergraph https://forum.unity.com/threads/doomsprite-like-effect-for-3d-models.1499240/
+- retrosprites https://github.com/Error-mdl/retrosprites
+- https://github.com/richardschembri/DoomStyleAnimatedBillboard
 
 ## Paid assets
 - https://assetstore.unity.com/packages/templates/systems/eight-directional-sprite-system-134177?aid=1101lGti
