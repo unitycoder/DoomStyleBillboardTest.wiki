@@ -1,6 +1,6 @@
 ### Just a collection of useful links
 
-- billboard imposter baking for Unity https://github.com/xraxra/IMP
+- billboard imposter baking for Unity https://github.com/xraxra/IMP (removed) *Copy: https://github.com/unitycoder/IMP
 - '720' degree billboarding https://forum.unity3d.com/threads/transfering-to-2d-a-3d-model-and-using-the-2d-in-a-360-degree-motion.459832/#post-2987450
 - https://forum.unity.com/threads/relative-position-for-changing-2d-graphics-in-3d-environment.307086/
 - BillBoarding : http://forum.unity3d.com/threads/leaf-card-billboards-camera-facing-matrix.186667/#post-1278929
